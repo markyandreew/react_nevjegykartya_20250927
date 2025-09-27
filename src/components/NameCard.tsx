@@ -1,4 +1,4 @@
-import { PropsWithChildren, useState } from "react";
+import { FC, PropsWithChildren, useState } from "react";
 import styles from "../styles/NameCard.module.css";
 
 export type NameCardProps = PropsWithChildren<{
@@ -6,7 +6,7 @@ export type NameCardProps = PropsWithChildren<{
   name: string;
 }>;
 
-export const NameCard = ({ img, name, children }: NameCardProps) => {
+export const NameCard: FC<NameCardProps> =  ({ img, name, children }: NameCardProps) => {
   const [called, setCalled] = useState(false);
 
   console.log("Komponens állapota _called:", name, called);
